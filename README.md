@@ -27,6 +27,8 @@ The main idea of this project is that the students can develop their logical thi
 ```bash
 git clone https://github.com/pratha141516/plottwist.git
 cd plottwist
+npm install
+npm run dev
 ```
 
 ## Current Status 
