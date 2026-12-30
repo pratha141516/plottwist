@@ -17,21 +17,7 @@
 /*h1 {
  color : #B59AFF;
 }*/
-p{
-  color: #A6A0BA;
-  font-size: 18px;
-  max-width: 650px;
-  text-align: center;
-  line-height: 1.8;
-}
-h2{
-  color:#B59AFF;
-  font-size: 24px;
-  border: 1px solid #7751C9;
-  padding: 12px 24px;
-  border-radius: 12px;
-  margin-top: 20px;
-}
+
 
 #spacer {
   height: 88px;
