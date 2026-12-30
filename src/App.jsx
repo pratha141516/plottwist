@@ -6,7 +6,7 @@ function App() {
     <>
       <section id="center">
         <div>
-          <h1>PlotTwist</h1>
+          <h1 className="text-4xl font-bold text-blue-600 text-center">PlotTwist</h1>
           <p>
             LIVE THE STORY. ENJOY CODING.
           </p>
