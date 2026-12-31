@@ -1,4 +1,5 @@
 import { FaGithub } from 'react-icons/fa';
+import { Link } from 'react-router-dom';
 function Footer(){
 
     return (
@@ -10,9 +11,10 @@ function Footer(){
         </div>
        <div className="flex flex-col gap-2">
    <h3 className="text-lg font-semibold text-white mb-2">Quick Links</h3>
-            <a href="/" className="text-gray-400 text-sm hover:text-[#B59AFF]">Home</a>
-            <a href="/missions" className="text-gray-400 text-sm hover:text-[#B59AFF]">Missions</a>
-            <a href="/about" className="text-gray-400 text-sm hover:text-[#B59AFF]">About</a>
+            <Link to="/" className="text-gray-400 text-sm hover:text-[#B59AFF]">Home</Link>
+            <Link to="/missions" className="text-gray-400 text-sm hover:text-[#B59AFF]">Missions</Link>
+            <Link to="/about" className="text-gray-400 text-sm hover:text-[#B59AFF]">About</Link>
+            <Link to="/dashboard" className="text-gray-400 text-sm hover:text-[#B59AFF]">Dashboard</Link>
         </div>
         <div>
            <h3 className="text-lg font-semibold text-white mb-3">Connect</h3>
